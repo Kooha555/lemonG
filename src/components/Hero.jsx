@@ -78,8 +78,9 @@ const Hero = () => {
         </div>
       </section>
 
-      <section className="relative flex items-center justify-center h-screen p-20 bg-gradient-to-t from-[#E7FD7B] via-[#dffd71] to-[#9afd7c]">
-        <div className="grid grid-cols-3 gap-14 place-content-center">
+      <section className="">
+        <div className="text-3xl text-center bg-[#9afd7c] pt-20">Recommend</div>
+        <div className=" gap-14 relative flex items-center justify-center h-screen bg-gradient-to-t from-[#E7FD7B] via-[#dffd71] to-[#9afd7c]">
           <Breath img={balm} indx="1" />
           <Breath img={coils} indx="2" />
           <Breath img={dish} indx="3" />
