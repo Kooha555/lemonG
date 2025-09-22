@@ -1,6 +1,10 @@
-import { Route, Router, Routes } from "react-router-dom";
+import { Route, Routes } from "react-router-dom";
 import Home from "./components/Home"
 import Navbar from "./components/Navbar"
+import Footer from "./components/Footer"
+import Productslist from "./components/Productslist"
+
+
 
 
 function App() {
@@ -10,16 +14,18 @@ function App() {
     <>
     <Navbar />
     
-    <main>
-      <Router>
+    <main className="pt-20">
+      
         <Routes>
           <Route path="/" element={ <Home /> } />
+          <Route path="/Products" element={ <Productslist /> } />
 
         </Routes>
-      </Router>
+       
+ 
     </main>
-
-    <Footer />
+     <Footer />
+  
     </>
   )
 }
