@@ -1,6 +1,5 @@
-
-import Footer from "./components/Footer"
-import Hero from "./components/Hero"
+import { Route, Router, Routes } from "react-router-dom";
+import Home from "./components/Home"
 import Navbar from "./components/Navbar"
 
 
@@ -9,11 +8,20 @@ function App() {
 
   return (
     <>
-      <Navbar />
-      <Hero />
-      <Footer />
+    <Navbar />
+    
+    <main>
+      <Router>
+        <Routes>
+          <Route path="/" element={ <Home /> } />
+
+        </Routes>
+      </Router>
+    </main>
+
+    <Footer />
     </>
   )
 }
 
-export default App
+export default App;
