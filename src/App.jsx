@@ -4,6 +4,7 @@ import Navbar from "./components/Navbar"
 import Footer from "./components/Footer"
 import Productslist from "./components/Productslist"
 import Aboutus from "./components/Aboutus";
+import Login from "./components/Login"
 
 
 
@@ -22,6 +23,7 @@ function App() {
           <Route path="/"         element={ <Home /> } />
           <Route path="/Products" element={ <Productslist /> } />
           <Route path="/aboutus"  element={ <Aboutus />} />
+          <Route path="/login"    element={ <Login />} />
           
 
         </Routes>
