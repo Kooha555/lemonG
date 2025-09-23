@@ -3,6 +3,8 @@ import Home from "./components/Home"
 import Navbar from "./components/Navbar"
 import Footer from "./components/Footer"
 import Productslist from "./components/Productslist"
+import Aboutus from "./components/Aboutus";
+
 
 
 
@@ -17,8 +19,10 @@ function App() {
     <main className="pt-18">
       
         <Routes>
-          <Route path="/" element={ <Home /> } />
+          <Route path="/"         element={ <Home /> } />
           <Route path="/Products" element={ <Productslist /> } />
+          <Route path="/aboutus"  element={ <Aboutus />} />
+          
 
         </Routes>
        

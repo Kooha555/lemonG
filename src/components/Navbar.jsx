@@ -14,8 +14,8 @@ const Navbar = () => {
         
         <ul className="flex text-xl gap-4">
           <Link to="/products"><li>products</li></Link>
-          <Link><li>About us</li></Link>
-          <Link><li>Contact</li></Link>
+          <Link to="/aboutus#about"><li>About us</li></Link>
+          <Link to="/aboutus#contact"><li>Contact</li></Link>
            <div className="flex gap-4 ">
           <input className="rounded-sm w-50 bg-[#f6f884] mb-4 shadow-inner focus:ring-0 focus:outline-none pl-2 text-xl" type="text" placeholder="search..." />
           <BiSearch className="text-3xl" />
@@ -27,7 +27,7 @@ const Navbar = () => {
 
         <ul className="flex gap-5">
           <li className="text-3xl"><GiShoppingCart /></li>
-          <li><Button className="text hover:bg-amber-950/80 hover:text-white shadow-md w-30" variant="ghost">log in</Button></li>
+          <li><Button className="text hover:bg-amber-950/80 hover:text-white shadow-md w-30" variant="ghost">login</Button></li>
         </ul>
       
       
