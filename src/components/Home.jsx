@@ -58,8 +58,8 @@ const Hero = () => {
           className="absolute top-0 left-1 bg-no-repeat w-full h-full">
         </div>
         <div className="flex justify-center items-center h-full">
-          <div className="text-amber-300 font-bold flex text-[10rem] ">
-            <h1 className="">
+          <div className="text-amber-300/50  font-bold flex text-[10rem] z-50">
+            <h1 className="font-borel">
               <TextAnimate animation="blurInUp" by="character" duration={3}>
               LemonG
               </TextAnimate>
@@ -89,7 +89,7 @@ const Hero = () => {
       </section>
 
       <section className="">
-        <div className="text-3xl text-center bg-[#9afd7c] pt-20">
+        <div className="text-4xl font-bold text-center bg-[#9afd7c] pt-20">
           <TextAnimate animation="slideUp" by="word">
           Recommend    </TextAnimate></div>
         <div className=" gap-14 relative flex items-center justify-center h-screen bg-gradient-to-t from-[#E7FD7B] via-[#dffd71] to-[#9afd7c]">

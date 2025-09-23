@@ -1,5 +1,6 @@
 import React from 'react'
 import { Button } from './ui/button'
+import { Link } from 'react-router-dom'
 
 const Breath = ({img, indx, name, desc}) => {
   return (
@@ -10,8 +11,8 @@ const Breath = ({img, indx, name, desc}) => {
 
     <div className="space-y-3 text-center">
       <h1 className="font-bold">{name}</h1>
-      <p className="text-sm leading-6 opacity-80 line-clamp-2">{desc}</p>
-      <Button className="bg-amber-800/50 hover:bg-amber-950/80 hover:text-white shadow-md w-full">see more</Button>
+      <p className="text-md leading-6 opacity-80 line-clamp-2">{desc}</p>
+      <Link to="/products"><Button className="bg-amber-800/50 hover:bg-amber-950/80 hover:text-white shadow-md w-full">see more</Button></Link>
     </div>
    </div>
    
