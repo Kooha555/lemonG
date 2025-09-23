@@ -10,6 +10,7 @@ import { Flip } from "gsap/Flip";
 import { useGSAP } from "@gsap/react";
 
 
+
 const Hero = () => {
 
   useGSAP(() => {

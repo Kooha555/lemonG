@@ -14,7 +14,7 @@ function App() {
     <>
     <Navbar />
     
-    <main className="pt-20">
+    <main className="pt-18">
       
         <Routes>
           <Route path="/" element={ <Home /> } />

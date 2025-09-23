@@ -10,7 +10,7 @@ const Breath = ({img, indx}) => {
     <div className="space-y-3 text-center">
       <h1 className="font-bold">LemonG</h1>
       <p className="text-sm leading-6 opacity-80">
-        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nobis, 
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nobis,
       </p>
     </div>
    </div>
