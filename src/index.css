@@ -16,6 +16,10 @@ body{
   background-image: linear-gradient(147deg, #fadadd 0, #fc9ead 74%);
 }
 
+body{
+  font-family:"Atkinson Hyperlegible", sans-serif;
+}
+
 @theme inline {
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);

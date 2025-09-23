@@ -1,13 +1,16 @@
 import floral from "../assets/floral.png";
 import breath from "../assets/breath2.png";
-import balm from "../assets/balm.png";
-import coils from "../assets/coils.png";
+import balm2 from "../assets/balm2.png";
+import coils2 from "../assets/coils2.png";
 import dish from "../assets/dish-soap.png";
 import Breath from "./Breath";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Flip } from "gsap/Flip";
 import { useGSAP } from "@gsap/react";
+import { TextAnimate } from "../components/ui/text-animate.jsx";
+
+
 
 
 
@@ -49,15 +52,19 @@ const Hero = () => {
   })
   return (
     <>
-      <section className="relative h-screen selection-1 bg-gradient-to-t from-[#e7f759] via-[#3EA829] to-[#18b12c] ">
+      <section className=" relative h-screen selection-1 bg-gradient-to-t from-[#e7f759] via-[#3EA829] to-[#18b12c] ">
         <div
           style={{backgroundImage: `url(${floral})`}}
           className="absolute top-0 left-1 bg-no-repeat w-full h-full">
         </div>
         <div className="flex justify-center items-center h-full">
           <div className="text-amber-300 font-bold flex text-[10rem] ">
-            <h1 className="">Lemon</h1>
-            <h1>G</h1>
+            <h1 className="">
+              <TextAnimate animation="blurInUp" by="character" duration={3}>
+              LemonG
+              </TextAnimate>
+              </h1>
+            
           </div>
           <div style={{backgroundImage: `url(${breath})`}}
           className="breath absolute bg-cover bg-center h-96 w-96 -translate-x-10 z-30"></div>
@@ -71,7 +78,9 @@ const Hero = () => {
             <div className="absolute top-1/2 left-1/12 -translate-y-1/2 h-90 w-90 second"></div>
             <div className="flex-1/2 p-y-30 pl-30 ml-40 space-y-4 w-300">
             <h2 className="text-4xl font-bold">
-            wellness starts at home 
+               <TextAnimate animation="slideUp" by="word">
+            wellness starts at home
+            </TextAnimate>
             </h2>
             <p className="leading-7 opacity-50 text-3xl">“Our herbal products are crafted from carefully selected natural ingredients, blending traditional wisdom with modern living. They are safe, eco-friendly, and designed to bring balance, beauty, and well-being into everyday life.”</p>
           </div>
@@ -80,11 +89,13 @@ const Hero = () => {
       </section>
 
       <section className="">
-        <div className="text-3xl text-center bg-[#9afd7c] pt-20">Recommend</div>
+        <div className="text-3xl text-center bg-[#9afd7c] pt-20">
+          <TextAnimate animation="slideUp" by="word">
+          Recommend    </TextAnimate></div>
         <div className=" gap-14 relative flex items-center justify-center h-screen bg-gradient-to-t from-[#E7FD7B] via-[#dffd71] to-[#9afd7c]">
-          <Breath img={balm} indx="1" />
-          <Breath img={coils} indx="2" />
-          <Breath img={dish} indx="3" />
+          <Breath img={balm2} indx="1" name="balm" desc="This balm helps relieve muscle tension, headaches, insect bites, and mild skin irritation while leaving a calming scent that refreshes the mind." />
+          <Breath img={coils2} indx="2" name="coils" desc="Eco-friendly mosquito coils made from natural lemongrass (Cymbopogon citratus), blended with herbal extracts to provide safe and effective protection against mosquitoes." />
+          <Breath img={dish} indx="3" name="inhaler" desc="A refreshing natural inhaler made from pure lemongrass essential oil, traditionally used in Thai herbal medicine." />
         </div>
       </section>
     
