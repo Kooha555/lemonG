@@ -1,20 +1,36 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import { GiShoppingCart } from "react-icons/gi";
+import { Button } from './ui/button';
+import { BiSearch } from "react-icons/bi";
 
 const Navbar = () => {
   return (
     <nav className="bg-amber-400/80 p-4 flex justify-between shadow-md fixed w-full z-100">
-        <div className="text-white text-2xl flex">
+        <div className="text-2xl flex">
           <img className="w-10" src="lemongrassicon.png" />
           <Link to="/"><span>LemonG</span></Link>
           </div>
-        <div>
-        <ul className="flex text-white text-xl gap-4">
+        
+        <ul className="flex text-xl gap-4">
           <Link to="/products"><li>products</li></Link>
           <Link><li>About us</li></Link>
           <Link><li>Contact</li></Link>
+           <div className="flex gap-4 ">
+          <input className="rounded-sm w-50 bg-[#f6f884] mb-4 shadow-inner focus:ring-0 focus:outline-none pl-2 text-xl" type="text" placeholder="search..." />
+          <BiSearch className="text-3xl" />
+
+        </div>
         </ul>
-      </div>
+
+       
+
+        <ul className="flex gap-5">
+          <li className="text-3xl"><GiShoppingCart /></li>
+          <li><Button className="text hover:bg-amber-950/80 hover:text-white shadow-md w-30" variant="ghost">log in</Button></li>
+        </ul>
+      
+      
     </nav>
   )
 }
