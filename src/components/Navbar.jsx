@@ -26,7 +26,7 @@ const Navbar = () => {
        
 
         <ul className="flex gap-5">
-          <li className="text-3xl"><GiShoppingCart /></li>
+          <Link to="/cart"><li className="text-3xl"><GiShoppingCart /></li></Link>
           <li>
             <Link to="/login"><Button className="text hover:bg-amber-950/80 hover:text-white shadow-md w-30" variant="ghost">login</Button></Link></li>
         </ul>
